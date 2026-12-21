@@ -100,3 +100,6 @@
     - "Added a Blog Posts dashboard report widget"
     - "Require a slug when importing posts to prevent import errors"
     - "Updated the declared minimum PHP version to 8.1"
+"2.4.0":
+    - "Added the scaffold:winter.blog console command that generates demo blog data."
+    - "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
